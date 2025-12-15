@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            AAPL_Excess   R-squared:                       0.700
+Model:                            OLS   Adj. R-squared:                  0.699
+Method:                 Least Squares   F-statistic:                     665.6
+Date:                Tue, 02 Dec 2025   Prob (F-statistic):          1.08e-258
+Time:                        03:13:46   Log-Likelihood:                 3871.1
+No. Observations:                1257   AIC:                            -7734.
+Df Residuals:                    1253   BIC:                            -7714.
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0007      0.000      2.194      0.028    7.37e-05       0.001
+Mkt_RF         1.2088      0.029     41.400      0.000       1.152       1.266
+SMB           -0.3678      0.054     -6.835      0.000      -0.473      -0.262
+HML           -0.3738      0.028    -13.231      0.000      -0.429      -0.318
+==============================================================================
+Omnibus:                      217.433   Durbin-Watson:                   1.897
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             2163.291
+Skew:                           0.478   Prob(JB):                         0.00
+Kurtosis:                       9.355   Cond. No.                         143.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

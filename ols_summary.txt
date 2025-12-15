@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            AAPL_Excess   R-squared:                       0.700
+Model:                            OLS   Adj. R-squared:                  0.699
+Method:                 Least Squares   F-statistic:                     972.9
+Date:                Tue, 02 Dec 2025   Prob (F-statistic):               0.00
+Time:                        03:13:46   Log-Likelihood:                 3871.1
+No. Observations:                1257   AIC:                            -7734.
+Df Residuals:                    1253   BIC:                            -7714.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0007      0.000      2.196      0.028    7.36e-05       0.001
+Mkt_RF         1.2088      0.023     51.446      0.000       1.163       1.255
+SMB           -0.3678      0.044     -8.291      0.000      -0.455      -0.281
+HML           -0.3738      0.028    -13.441      0.000      -0.428      -0.319
+==============================================================================
+Omnibus:                      217.433   Durbin-Watson:                   1.897
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             2163.291
+Skew:                           0.478   Prob(JB):                         0.00
+Kurtosis:                       9.355   Cond. No.                         143.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
